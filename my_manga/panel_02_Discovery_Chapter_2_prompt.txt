@@ -1,0 +1,41 @@
+PANEL 2: Discovery Chapter 2
+============================================================
+
+IMAGE PROMPT:
+Professional Japanese manga illustration, black and white ink art style.
+
+CHARACTER: Science-kun - A heroic scientist character with determined eyes
+
+SCENE: Scene depicting part 2 of the scientific discovery
+
+CHARACTER ACTION: Character investigates the phenomenon
+
+SCIENTIFIC ELEMENT: Scientific element 2
+
+MANGA STYLE SPECIFICATIONS:
+- Strictly black and white, no color
+- Heavy black ink outlines with varying line weights
+- Screentone dot patterns for shading and texture (like classic manga)
+- Cross-hatching for depth and shadows
+- Dramatic speed lines radiating from action or emotion
+- Starbursts and impact effects for dramatic moments
+- Dynamic camera angle emphasizing the action
+- Manga-style speech bubble with text: "This is amazing! Let me show you what we found..."
+
+COMPOSITION:
+- Science-kun must be prominently featured
+- Scientific elements rendered in hand-drawn manga style (not photorealistic)
+- Dramatic, dynamic pose conveying energy and passion
+- Shonen manga aesthetic - powerful, inspirational, epic
+
+TECHNICAL RENDERING:
+- Traditional manga pen and ink technique
+- Ben-Day dots/screentones for gray values
+- Strong contrast between black and white areas
+- Action lines and motion blur for dynamism
+- Professional mangaka-level artwork quality
+
+Panel type: Full manga page illustration, ready for publication.
+
+DIALOGUE:
+This is amazing! Let me show you what we found...
